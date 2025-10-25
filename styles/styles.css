@@ -26,3 +26,129 @@
     box-sizing: border-box;
     font-family: "Noto Sans", sans-serif;
 }
+
+body{
+    background: linear-gradient(250deg, #040918 0%, #091540 100%);
+}
+
+header{
+    display: flex;
+    justify-content: center;
+}
+
+.header{
+    background-color: var(--Neutral_700);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding: 10px 10px;
+    width: 90%;
+    border-radius: 15px;
+}
+
+.header img svg{
+    color: #EBF2FC;
+}
+
+.header .container_active_mood{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    background-color: var(--Neutral_600);
+    border-radius: 10px;
+    border: none;
+}
+
+.header .container_active_mood:hover{
+    background-color: var(--Red_700);
+}
+
+.section_buttons_filter{
+    display: flex;
+    align-items: center;
+    padding-top: 35px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.section_buttons_filter h1{
+    color: var(--Neutral_200);
+    margin-bottom: 10px;
+}
+
+.section_buttons_filter .container_buttons_filter{
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.section_buttons_filter .button_filter{
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: var(--Neutral_600);
+    color: var(--Neutral_100);
+    font-size: 1rem;
+}
+
+.section_buttons_filter .button_filter:hover{
+    background-color: var(--Red_700);
+}
+
+.container_cards{
+    padding: 25px 25px;
+}
+
+.card{
+    background-color: var(--Neutral_700);
+    /*width: 85%;*/
+    padding: 10px;
+    border: solid 1px white;
+    border-radius: 10px;
+    max-width: 400px;
+}
+
+.card h2, p{
+    color: var(--Neutral_100);
+}
+
+.card article{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.card .card_title{
+    font-size: 1.3rem;
+}
+
+.card .card_text{
+    color: var(--Neutral_300);
+}
+
+.card .footer_card{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card .button_remove{
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: solid 1px var(--Neutral_200);
+    background-color: var(--Neutral_700);
+    color: var(--Neutral_100);
+    font-size: 1rem;
+}
+
+.card .button_remove:hover{
+    background-color: var(--Red_700);
+    color: black;
+}
+
+.card .button-switch:checked{
+    background-color: var(--Red_700);
+}
